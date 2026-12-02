@@ -1,99 +1,1358 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 2
+/Kids [ 3 0 R 9 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Contents 4 0 R
+/MediaBox [ 0 0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/Length 8370
 >>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 45.6 732.6 cm
+q
+0.070588 0.203922 0.356863 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 18 Tf
+21 TL
+165.918 0 Td
+(BRADEN BRADSHAW) Tj
+T*
+-165.918 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 45.6 718.6 cm
+q
+0.294118 0.372549 0.466667 rg
+BT
+1 0 0 1 0 2.5 Tm
+/F3 9.5 Tf
+12 TL
+183.659 0 Td
+(Data Scientist \174 Revenue Operations) Tj
+T*
+-183.659 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 45.6 706.6 cm
+q
+0.294118 0.372549 0.466667 rg
+BT
+1 0 0 1 0 1.8 Tm
+/F1 8.2 Tf
+10 TL
+110.7705 0 Td
+(Pleasant Grove\054 UT\054 United States \174 801\055227\0559753 \174 bradshaw\056braden\100gmail\056com) Tj
+T*
+-110.7705 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 45.6 681.6 cm
+q
+0.294118 0.372549 0.466667 rg
+BT
+1 0 0 1 0 11.2 Tm
+/F3 7.8 Tf
+9.5 TL
+26.9655 0 Td
+(For a more interactive experience\054 including a project portfolio and my own custom AI CV\057Resume Helper \050in development\051\054 please visit) Tj
+T*
+195.936 0 Td
+(bradenbradshaw\056com) Tj
+T*
+-222.9015 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 45.6 660.6 cm
+q
+0.847059 0.886275 0.933333 RG
+0.5 w
+n
+0 -3 520.8 14 re
+S
+Q
+q
+0.184314 0.490196 0.360784 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 9 Tf
+11 TL
+(PROFILE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 595.4 cm
+q
+0.113725 0.168627 0.227451 rg
+BT
+1 0 0 1 0 53 Tm
+/F1 8.2 Tf
+10.2 TL
+(Analytical and research\055driven professional with a background in behavioral science and a focus in data science\056 Experienced in uncovering) Tj
+T*
+(actionable insights from complex\054 multi\055source datasets\055spanning web analytics\054 CRM systems\054 and longitudinal customer data\056 Skilled in) Tj
+T*
+(predictive modeling\054 attribution analysis\054 structural modeling\054 and survey design\054 with a track record of driving strategic decisions through data\056) Tj
+T*
+(Adept at developing scalable reporting and automation systems using tools like BigQuery\054 SQL\054 Salesforce\054 and Sigma\056 Passionate about) Tj
+T*
+(applying statistical methods and machine learning techniques to understand user behavior\054 optimize business outcomes\054 and support) Tj
+T*
+(data\055informed product and marketing strategies\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 577.4 cm
+q
+0.847059 0.886275 0.933333 RG
+0.5 w
+n
+0 -3 520.8 14 re
+S
+Q
+q
+0.184314 0.490196 0.360784 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 9 Tf
+11 TL
+(WORK EXPERIENCE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 552.4 cm
+q
+BT
+1 0 0 1 0 12.3 Tm
+10.5 TL
+/F2 8.7 Tf
+0.113725 0.168627 0.227451 rg
+(Lead Operations \046 Marketing Data Scientist\054 AlterMe) Tj
+/F1 8.7 Tf
+T*
+/F3 8.7 Tf
+(August 2024 \055 Present \174) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 541 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+-0.103111 Tw
+(Owner of product and marketing analytics for the company\054 bridging insights across customer behavior\054 web engagement\054 and internal operations\056) Tj
+T*
+0 Tw
+ET
+Q
+Q
+q
+1 0 0 1 45.6 520.2 cm
+q
+BT
+1 0 0 1 2 10.9 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 10.9 Tm
+/F1 7.9 Tf
+9.4 TL
+(Increased revenue lead efficiency by 40\045 by implementing logistical optimizations such as standardized calendars\054 overbookings\054 and smart lead) Tj
+T*
+(routing and handoffs based on behavioral data\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 499.4 cm
+q
+BT
+1 0 0 1 2 10.9 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 10.9 Tm
+/F1 7.9 Tf
+9.4 TL
+(Overhauled\054 designed\054 and implemented all\055new team workcenter with a data and revenue\055focused model\054 driving up team efficiency by 20\045\054) Tj
+T*
+(complete with personalized AI training and coaching and smart comparative insights\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 478.6 cm
+q
+BT
+1 0 0 1 2 10.9 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 10.9 Tm
+/F1 7.9 Tf
+9.4 TL
+(Set up Model Context Protocol \050MCP\051 integrations for Snowflake\054 Sigma\054 and Salesforce\054 bringing source\055specific context\054 metric definitions\054 and) Tj
+T*
+(layered data access into AI sessions for brainstorming\054 analysis\054 and performance monitoring\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 457.8 cm
+q
+BT
+1 0 0 1 2 10.9 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 10.9 Tm
+/F1 7.9 Tf
+9.4 TL
+(Built predictive models \050e\056g\056\054 logistic regression\054 multivariate analysis\051 to quantify client success probabilities and uncover key drivers of business) Tj
+T*
+(outcomes\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 437 cm
+q
+BT
+1 0 0 1 2 10.9 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 10.9 Tm
+/F1 7.9 Tf
+9.4 TL
+(Designed and maintained dashboards and reports in Sigma\054 Salesforce\054 and GA to track KPIs across marketing funnels\054 user engagement\054 and) Tj
+T*
+(sales operations\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 416.2 cm
+q
+BT
+1 0 0 1 2 10.9 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 10.9 Tm
+/F1 7.9 Tf
+9.4 TL
+(Developed a Multi\055Touch Attribution model integrating data from web traffic\054 marketing sources\054 and CRM activity to assess channel) Tj
+T*
+(effectiveness\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 395.4 cm
+q
+BT
+1 0 0 1 2 10.9 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 10.9 Tm
+/F1 7.9 Tf
+9.4 TL
+(Automated customer lifecycle flows using Salesforce Flows and Webhooks\054 enabling fully managed SMS\057email drip campaigns and internal) Tj
+T*
+(workflow enhancements\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 384 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Queried and joined datasets from BigQuery and Snowflake to blend web analytics with CRM and transactional data for holistic funnel analysis\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 372.6 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Defined\054 tracked\054 and evolved company\055wide KPIs to align team performance with strategic goals\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 351.8 cm
+q
+BT
+1 0 0 1 2 10.9 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 10.9 Tm
+/F1 7.9 Tf
+9.4 TL
+(Conducted in\055depth statistical analyses on customer and employee data\054 including survey responses\054 to inform product\054 marketing\054 and) Tj
+T*
+(operational strategies\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 340.4 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Acted as primary statistician in User Analytics\054 conducting longitudinal studies to measure product impact and retention outcomes over time\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 315.4 cm
+q
+BT
+1 0 0 1 0 12.3 Tm
+10.5 TL
+/F2 8.7 Tf
+0.113725 0.168627 0.227451 rg
+(Researcher\054 University of Utah) Tj
+/F1 8.7 Tf
+T*
+/F3 8.7 Tf
+(September 2025 \055 Present \174) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 304 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Collected\054 organized\054 analyzed\054 and disseminated data from a multi\055year project) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 283.2 cm
+q
+BT
+1 0 0 1 2 10.9 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 10.9 Tm
+/F1 7.9 Tf
+9.4 TL
+(Created and implemented a brand\055new interview analysis system that would transcribe\054 score\054 analyze\054 and examine open\055ended interview data) Tj
+T*
+(based on a customizable\054 structured approach\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 271.8 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Overhauled outdated research practices to increase research efficiency and disseminability\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 260.4 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Automated and standardized data pipelines from collection to analysis and dissemination\056) Tj
+T*
+ET
+Q
+Q
+
+endstream
 endobj
 5 0 obj
 <<
-/Contents 10 0 R /MediaBox [ 0 0 612 792 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/F1 6 0 R
+/F2 7 0 R
+/F3 8 0 R
 >>
 endobj
 6 0 obj
 <<
-/Contents 11 0 R /MediaBox [ 0 0 612 792 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 7 0 obj
 <<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Author (Braden Bradshaw) /CreationDate (D:20260712102219-06'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260712102219-06'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Braden Bradshaw CV 7.12.2026) /Trapped /False
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Count 2 /Kids [ 5 0 R 6 0 R ] /Type /Pages
+/Contents 10 0 R
+/MediaBox [ 0 0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 10 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2880
+/Length 10551
 >>
 stream
-Gb!#]?$"a[&q'GWR$YL,XsAat^>D\*S8;r2NFP&:IE2da65!aj:^BmT[e@a[%mX#j/?a6#lH2jOrfAO9cnj/,K1$F5DreVZ3ROlhHMJn^.&OU:7K&lTG?8m3GP:DTWh8VgJg$,"0tntp?4XnM3#I]*Lr8'pN[a0$L>u^'b/G56Mq[iNFI-M)R%c==*Cmb_1`QW3]F`Ls9'<BqVQVY&-2r)boCVV^]),*Ds/,5#;[DM1rr*a21i<DQ-iF<H#JEtskYEVj&+O<)+J:\2plKeYi?.7Ne;.ho$\j:**Ree4"l1Lt(02;GJ'a0[bG(0l@3nQTPqL95cM^O&&na3%Vf>2BfZ+lW3:M2"?(=b/N.?<sk]J5+&V['jV-_=TICd>26<T`)XVFkT`'+[+DB+_KPL6%Y?Y?3+bu/?Zr]q>"=l_n\6)*u,M%95=I\bp^qSu*`p`LXT;;g`UV;R6j@5&Q/RPVY),mh_:.7k6iGUHOo-->Vk*Z7Og9N<?@Q)\;E#?Rc$.MGH*?.uj7PU98'P]'-3$;)dXF\^D0FRe7T2pt[9Un;4QQ0?E%.O[_l1VLqnkV"SMZsl!@Xd)blJKpVV%XZ)S3"K2NiBD't*!_Z]qJ4`<@11i"%u^P@GW^pT"2ZD_LMkt?!L:o4JPUE81l+M,(%hlPgq!ZAB\`(8KqOL_-:?]T$qK@W_btE!DrSp[[GL`Pc%e7HXtH3:O%24GOo'9c;8d1F+<#9fB_Zi%+%-Vt)tY29CZ$,sHs2>BCK2Q6Q^CYh.EZ2S9hT$)i:P9j0k`!uYYfS#Pg2[;^F45Ya-!-b>`,r;-/LS;.fd&?TXdO<q2(?j[=0d%bI17&a/^CMCQp65k0W9r;:ofQEJ5:<=B\)`&p8eJU'/2S.'GD,\jfaIG2q\D[&.V>U+!P:2KFNhr4,LV/oKO0fbuA^r5,^M\l^B('oJZ4%AMj,SUbVH<L12Bg3?Yp9U2gP>c0?p(0JW2;U$\OeF-r_<]@Ig&mI(-H]MW/;jD./77#rr7AiH"U3l<ZH(rKHoUHb?4oglL4"O?_%j[%[2e88*I'N<P[]rP*\ZuL<BbgAV,h&Gg9("alLRaJ6kB-(CTL"k%2m(Z!ThO98HDMB!.p6aOFSkS8?UQ6c>aO6q]YpoR*<gO:Hpq/5HDW4)bM6itD>aJ<;mS!T>hZ#LNUM4V/6*i"NEj%o=d^fKorS91>)cu^AVnamaiY_P9l5#DYH5msmuh9&1FeQl0Btil#2^/f[>fi:lDaojk=?r"3(70=&B]?6pJI5'372]?;;6%c649DMh#'L*^Kk4']Y"+7iY4Nai[3AHJr^#S!bd!Plb(>!)"BMFdg2LO8WiEI/,bC_[g4#^EJLD/"Q@%9nThE[bB'a9/+p+/dqXH2UH"50e>6sC*,+CT-]Z`<*ZPO,V(iC@;rGYK";,$rmth'fa?F8mL(eUjl+1`9a.puImgpLU0a]76(S(`qL-ZOI,0nSjc9H+P<%OL5Gd4Z("C<Y,bgNba.*u_8;PabMVI_iOPStk);U_cZR+c)U&.?USk\K(t0N4BWZd]b4aK[l0BZqB6"O`B-q1$D+Di[7^cefI/aYM1GjBZ'2'e&6djWnA0ZRtjfTD4mb4^]BL]hC'tb,O'gY#nUK+Bq3n=@AR/7T.*5P(*R`Yl;kR^;hE,RilY#mFr6\aL>a/-,/U=gcu0+:447:#Q/rhq>OoFUdLaoq%(8L.4V9'V\Uc]a]2Gq1JTI+XBWaTQs8XYdH,enYEt6E3O/<R_I]q:C]HZ^oWZe:>da,Q*9K*gJ*OD&Hb"pQ\><'WL0]VY*ZQEG>89k%'((?`Z'RW*?JH%VSW,UoQVfiK4K#j)W`00)rIYJ4YfJS%"J*!j!VrJ^B!&L4CJcRZd^;C:nq'm8>D82-c*rpJbhUtq#qIK]CF3XC;\kP[OK?\Eh6V646Wb7=\42,*9Jp"$$Jtjp(=*KJf6+4IN"%he5Q$rWZ^b_@L8bQL*JSXBc3HM>7rP:6Y;^U=>eb'"I&@&;W[Nt?Njgr3&:"Y]iH:3dq'3-;7aDZGk=6CiHLL4sSRrq7meLHra%j>aHrAn_fY_u_(-3S[m*OG[CsMY(1sO%sNM"@2)0sk4Y2]Z_%$XsU5r$eF%bL%r/>M0F'ZI'Gm]9WP-ccus[7t'#kF(0`?@Gt=oZ"Sg3.7+!-1hYF8KOp[+_KCC\/$JXq"j`o0-ss^E0mc$NM'%RKK67Q/Y5Z4]I-_^dYTL4PIQAGj/r?7rp?4G*EDk4='bR5+!uCJ2WKl@IL<cVB*)!E8o;T9iGd091?E6`DkV=^;bs]%?.UcZ9:^@2p.Wggo*P2<PMU<"n<EFUQ?2.=Jn)I5/',-Dem,01hKCh-Q(AGq6Sjsl(OiS-:M3ot*kC+R]?h``M9%)oN`pk)$TA%Q!hmfDq=7o/p??1006WoQ:kR<G>Np&^p2A=CMZ`2>$;/+X#8mDIgIrN4r-5.bXb-&ubhjFaHc,&,"$U:q9c^$]4c7*b[l[EO-s2TrZ(=^7G<Ul0K:`PFDL2fli%H$i9GnT-o4D<]aVFL$<l/tp:8/Y>j+[]R<$>&Rf/k<%s7>l2;r>X;dbPnL"(STg$2\8Po$j=\MZT.=%$>&N*rPt>],*\![_C*k-FjU?Z'>\on0$*J*VFbH5,j,;aAq2pEb?^eI:KbjQHbE]#mA+X31sPb0XeAq*K4P,^BR-l`\OICCPAB!BrQ%Ja=`1c^fG$S3$n'&0WlbMV/1.Q3W-M1q3hcr;KO((1>Q0$@;RHjSUa/RB:-9(NOtZV%W;Nl0qY$#S9XT1UH`>;m:Kh)K%.Wogl\@p=Psig-`XnifY+sWg)eb@)mQiLcknu;)K'DjS$VkX;d?Z2e;E_-AU@eQ3gP&U[D/]]_a_VW5=.YKIf^n2$P<~>endstream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 45.6 732.6 cm
+q
+BT
+1 0 0 1 0 12.3 Tm
+10.5 TL
+/F2 8.7 Tf
+0.113725 0.168627 0.227451 rg
+(Clinical Aide\054 Wasatch Behavioral Health) Tj
+/F1 8.7 Tf
+T*
+/F3 8.7 Tf
+(September 2023 \055 July 2024 \174) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 721.2 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Worked with children with Autism to improve social skills through Applied Behavioral Analysis \050ABA\051 therapy\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 709.8 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Collected longitudinal data on client outcomes and success rates\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 698.4 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+BT
+1 0 0 1 12 1.5 Tm
+9.4 TL
+/F1 7.9 Tf
+0.14902 0.219608 0.298039 rg
+(Collaborated with therapists and families to support children) Tj
+(\047) Tj
+(s development and behavioral progress\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 687 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+BT
+1 0 0 1 12 1.5 Tm
+9.4 TL
+/F1 7.9 Tf
+0.14902 0.219608 0.298039 rg
+(Provided emotional and behavioral support to enhance the clients) Tj
+(\047 coping strategies\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 662 cm
+q
+BT
+1 0 0 1 0 12.3 Tm
+10.5 TL
+/F2 8.7 Tf
+0.113725 0.168627 0.227451 rg
+(Youth Tutor\054 Oasis Ascent) Tj
+/F1 8.7 Tf
+T*
+/F3 8.7 Tf
+(Provo\054 UT \174 Millcreek\054 UT \174 June 2022 \055 August 2023 \174) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 650.6 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Assisted teenagers in academic subjects while providing emotional and behavioral support\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 639.2 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Mentored youth to build coping strategies and emotional regulation techniques\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 627.8 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Worked closely with therapists and families to monitor progress and adjust care plans\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 602.8 cm
+q
+BT
+1 0 0 1 0 12.3 Tm
+10.5 TL
+/F2 8.7 Tf
+0.113725 0.168627 0.227451 rg
+(Research Assistant\054 Brigham Young University) Tj
+/F1 8.7 Tf
+T*
+/F3 8.7 Tf
+(Provo\054 UT \174 September 2020 \055 April 2023 \174) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 591.4 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Conducted research on social psychology topics\054 focusing on the effects of social relationships on mental health\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 580 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Analyzed data using statistical software and contributed to published research papers\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 568.6 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Organized and automated data analysis for ongoing studies\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 543.6 cm
+q
+BT
+1 0 0 1 0 12.3 Tm
+10.5 TL
+/F2 8.7 Tf
+0.113725 0.168627 0.227451 rg
+(Teaching Assistant\054 Brigham Young University) Tj
+/F1 8.7 Tf
+T*
+/F3 8.7 Tf
+(Provo\054 UT \174 January 2021 \055 December 2022 \174) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 532.2 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Taught and tutored inferential statistics and writing to undergraduate students\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 520.8 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Met with students one\055on\055one to assist with coursework and improve their statistical knowledge\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 509.4 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Assisted students in preparing and presenting their research at conferences\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 484.4 cm
+q
+BT
+1 0 0 1 0 12.3 Tm
+10.5 TL
+/F2 8.7 Tf
+0.113725 0.168627 0.227451 rg
+(Researcher\054 Brigham Young University) Tj
+/F1 8.7 Tf
+T*
+/F3 8.7 Tf
+(June 2021 \055 May 2022 \174 25 hours\057week) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 473 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Synthesized research into reports for analysis on social relationships and mental health\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 461.6 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Collaborated with teams of researchers from universities and worked with the Health Sector panel\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 450.2 cm
+q
+BT
+1 0 0 1 2 1.5 Tm
+/F1 10 Tf
+12 TL
+0.14902 0.219608 0.298039 rg
+(\055) Tj
+ET
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 12 1.5 Tm
+/F1 7.9 Tf
+9.4 TL
+(Edited chapters and ghostwrote articles for publication in professional psychology outlets\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 432.2 cm
+q
+0.847059 0.886275 0.933333 RG
+0.5 w
+n
+0 -3 520.8 14 re
+S
+Q
+q
+0.184314 0.490196 0.360784 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 9 Tf
+11 TL
+(EDUCATION) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 407.2 cm
+q
+BT
+1 0 0 1 0 12.3 Tm
+10.5 TL
+/F2 8.7 Tf
+0.113725 0.168627 0.227451 rg
+(Master of Statistics \050Ongoing\051) Tj
+/F1 8.7 Tf
+T*
+/F3 8.7 Tf
+(University of Utah\054 Salt Lake City\054 UT) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 386.8 cm
+q
+BT
+1 0 0 1 0 10.8 Tm
+9.2 TL
+/F2 7.6 Tf
+0.14902 0.219608 0.298039 rg
+(Relevant Coursework\072) Tj
+/F1 7.6 Tf
+( Advanced Statistical Analysis\054 Regression Modeling\054 Structural Equation Modeling\054 Sociological Statistics\054 Statistical Inference\054) Tj
+T*
+(Population Techniques) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 361.8 cm
+q
+BT
+1 0 0 1 0 12.3 Tm
+10.5 TL
+/F2 8.7 Tf
+0.113725 0.168627 0.227451 rg
+(Bachelor of Science in Psychology) Tj
+/F1 8.7 Tf
+T*
+/F3 8.7 Tf
+(Brigham Young University\054 Provo\054 UT) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 350.6 cm
+q
+BT
+1 0 0 1 0 1.6 Tm
+9.2 TL
+/F2 7.6 Tf
+0.14902 0.219608 0.298039 rg
+(Relevant Coursework\072) Tj
+/F1 7.6 Tf
+( Advanced Statistical Analysis\054 Psychopathology\054 Clinical Psychology\054 Positive Psychology\054 Statistical Methods for Research) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 332.6 cm
+q
+0.847059 0.886275 0.933333 RG
+0.5 w
+n
+0 -3 520.8 14 re
+S
+Q
+q
+0.184314 0.490196 0.360784 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 9 Tf
+11 TL
+(SKILLS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 319.4 cm
+q
+BT
+1 0 0 1 0 1.6 Tm
+9.2 TL
+/F2 7.6 Tf
+0.14902 0.219608 0.298039 rg
+(Data \046 Statistical Analysis\072) Tj
+/F1 7.6 Tf
+( Predictive Modeling\054 Regression Analysis\054 KPI Modeling\054 Factor Analysis\054 Multi\055Touch Attribution\054 Survey Design) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 298 cm
+q
+BT
+1 0 0 1 0 10.8 Tm
+9.2 TL
+/F2 7.6 Tf
+0.14902 0.219608 0.298039 rg
+(Tools \046 Platforms\072) Tj
+/F1 7.6 Tf
+( R\054 Stata\054 JMP\054 Excel\054 SQL\054 BigQuery\054 Snowflake\054 Sigma\054 Salesforce CRM \050including Flows \046 Webhooks\051\054 Google Analytics\054 Google) Tj
+T*
+(Data Studio) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 285.8 cm
+q
+BT
+1 0 0 1 0 1.6 Tm
+9.2 TL
+/F2 7.6 Tf
+0.14902 0.219608 0.298039 rg
+(AI \046 Data Integrations\072) Tj
+/F1 7.6 Tf
+( Model Context Protocol \050MCP\051\054 AI context configuration\054 metric definitions\054 layered data access) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 273.6 cm
+q
+BT
+1 0 0 1 0 1.6 Tm
+9.2 TL
+/F2 7.6 Tf
+0.14902 0.219608 0.298039 rg
+(Marketing \046 Web Analytics\072) Tj
+/F1 7.6 Tf
+( Funnel Analysis\054 Customer Journey Mapping\054 Marketing Attribution\054 A\057B Testing\054 Campaign Analysis) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 261.4 cm
+q
+BT
+1 0 0 1 0 1.6 Tm
+9.2 TL
+/F2 7.6 Tf
+0.14902 0.219608 0.298039 rg
+(Business \046 Communication\072) Tj
+/F1 7.6 Tf
+( Data\055Driven Strategy\054 Report Building\054 Cross\055Functional Collaboration\054 Health \046 Wellness Coaching\054 Crisis Intervention) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 243.4 cm
+q
+0.847059 0.886275 0.933333 RG
+0.5 w
+n
+0 -3 520.8 14 re
+S
+Q
+q
+0.184314 0.490196 0.360784 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 9 Tf
+11 TL
+(CERTIFICATIONS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 230.2 cm
+q
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.6 Tf
+9.2 TL
+(HIPAA Certification \174 FERPA Certification) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 212.2 cm
+q
+0.847059 0.886275 0.933333 RG
+0.5 w
+n
+0 -3 520.8 14 re
+S
+Q
+q
+BT
+1 0 0 1 0 2 Tm
+11 TL
+/F2 9 Tf
+0.184314 0.490196 0.360784 rg
+(PUBLICATIONS \046 PRESENTATIONS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 189.8 cm
+q
+BT
+1 0 0 1 0 10.8 Tm
+9.2 TL
+/F1 7.6 Tf
+0.14902 0.219608 0.298039 rg
+(Shawcroft\054 J\056\054 Coyne\054 S\056 M\056\054 \046 Bradshaw\054 B\056 \0502022\051\056 An analysis of the social context of video games\054 pathological gaming\054 and depressive symptoms\056) Tj
+T*
+(Cyberpsychology\054 Behavior\054 and Social Networking\056 Link) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 168.4 cm
+q
+BT
+1 0 0 1 0 10.8 Tm
+9.2 TL
+/F1 7.6 Tf
+0.14902 0.219608 0.298039 rg
+(Proctor\054 A\056 S\056\054 Bradshaw\054 B\056\054 Holt\055Lunstad\054 J\056\054 \046 Frost\054 M\056 \0502023\054 April 14\051\056 How Chronic Loneliness Levels and Well\055being are Associated with Resting) Tj
+T*
+(Heart Rate Variability\056 https\072\057\057doi\056org\05710\05617605\057OSF\056IO\0579J47M) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 147 cm
+q
+BT
+1 0 0 1 0 10.8 Tm
+9.2 TL
+/F1 7.6 Tf
+0.14902 0.219608 0.298039 rg
+(Bradshaw\054 B\056\054 Proctor\054 A\056 S\056\054 Ladle\054 R\056\054 \046 Frost\054 M\056 \0502024\051\056 The impact of ambient noise on patron stress levels while studying in the library\056 The Journal of) Tj
+T*
+(Academic Librarianship\054 50\0505\051\054 102906\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 134.8 cm
+q
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F2 7.6 Tf
+9.2 TL
+(Presentations\072) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.6 122.6 cm
+q
+0.14902 0.219608 0.298039 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.6 Tf
+9.2 TL
+(APS Conference \0502023\051\054 IPPA World Congress \0502023\051) Tj
+T*
+ET
+Q
+Q
+
+endstream
 endobj
 11 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 3030
+/Author (Braden Bradshaw)
+/CreationDate (D\07220260712102219\05506\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220260712102219\05506\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Braden Bradshaw \174 Curriculum Vitae)
+/Trapped /False
 >>
-stream
-Gb!#^?$"^l&q0MXR&;Ll_QkH$o7i*M@pb#uOA0SW?Nt40'2'6TAn3Muq=33&,73^u.$s8"&1=n4o[Tj8T0>Dq7pPi[bkE5'jD$t5D`m%TA?d=bgM)kjQs;;i^7KVhOmS1X-,#TThh)(*_\ld'&^PZ)A<@GLFZOd0jc*(4:(K#?G[@H6GMm,Cht;?7nble+it8gKND[nu*mg8_H,uH81K@BZ&\2?_IH!T1#O`OiF`^@o?d/*Vf-H9(_e,t)Cs6%Z=gDS$po`Ku(Z[30\+k<>Ho's&nIWo7pj*g>mlCAk!Vs[O3"h.+CG>950#q`<>T[GE#$n\K56lVG2)):?QlEkIIX'*9*P?$okW&aXa2#RKpakJN$d".hL]e<N6ci6<29[pZ$.4@o,a75E&L@Jg32oCha,9(OML5lRAQd79&pm.Z;]9Qh=6-&0]G`u(_m)n`D!TRNj:7^ZW<"ggEQeIn!QH<hF.J(+U*Ci3P_bP,&::F6aE8U<V?fm`U@KF78eFWP;`-:R#CX,0X2]N@Z6GgP!.T#<N0u:%5(>j-Rm=-`NGq<"%Y6-@LWZqs86rL@4@\@<p4jh8HXa8$&k!%%?1)A-XBJ6sWXbbPn'h?+69TjXKS1X<F+K!h&R1)!!6!<AV?'$m$bE8<,8,fkVe`"`6G;OSD!?C%+@dsAIt=s==l`c--Fp$VY<s&?j4-^D7PC4kdt2rl'@;=r1A4gdhrQ:S2=s0PL\Wu4g?N4.2Kh1M!O;[LV*@q0$'p*R/>[,/(#^U8!=`2K"%_tQ$RgWO)dkis2?P<\STUa,96+feH@96(]FY^[fG`<@Xd;&tqtCLW1%,[8Cn8T\2ZUf>9)7)OT&kFio_Li#."bVM"qA=B'bc^M!3FU.ErZZa?pOop!aT9(ecOh,#CneFi+G_<.`(aZ@ae:8ad(rQLaE8C!7LWkj\J-_Y.&mN".iX>(CNHk4T;1gmgQk\DL\k;o$]9O/ROg"!IY@MPGrC1M--jgOQMK,W_$58a;%_VOrQl]X]@n-`2Ypk10Xi1igI[$YT:U[aB6_+(3KE@W?Gd\hZ!Qu@tSUe5U\=Fg3@E[<dKBL8(InheWMS,USNKPq(h(^g.+)s)6g7RL2R%`>/\*Ze!)'iVS8aj-H7k[>\Ii(=!.WR*ef:S*+Z/SG1s(M*.AZ^Jj"au^N/Gnd57cLN'AB5rAtco3oJVU50S3ufB*h_7N-&AF`&->:KIs@XYuqMa`4BE)p't3$EVP%ONFo+@1N)l8Of=RQY#&;]gaqhg30q\#bWf^&1RNg(b%<V.OIWI9>rg9)@[bLTEla_jYK2I9Z8>jiL8:?iXS_e+&kG.63M+4-<WeaAfi8D:s2a0"quB\D,d81)@?YUA`)pb%tstD)a9J+Q[<H1Z+_T->Eh$s4%>V8b7/^rR\4u/;p4BPRmNR.&ah,I*#pSITgQ;P?0V*dq`f#[R/+MGakL+ioNKmu@@trc\//<<#69l1!L50K;]>VZhXV7^+1m73N\E0LQ_l=:_ZV=$PA:9P+\+A@Lk;su2UljpPhnq3nkLL0>0JNjN1UFCLgtNmXMF;Zl"A<n_UoR/g5aP:2+=G#m^\khEV`eh:uHsArZSU4cJZ5lB.9?nd40Huf7mgu\[eBnp"M(Ni;a48!-)1J\(>Q5Lu/Ap:%1>$TmNAjr8"9uE,g7)U#nAkhLVaK/Q<AjqC7VJo3I-"B\Zh<oPe+a;EHnVCOFPeC6CS2Oc8NL,9tj%L?7SA[JJ^s_\V6I(5VlDU)k<Ro*(j+MqJcr/2F4djP)/?iq*EmL/5<7'^h^P><Hbc))J$4&o/[X('>6^QBj4ojLC_!rAD'kg\V[q$Me;:[)93FljgL94)1(;1o;HIa7MeXVUs`0@eP\sknQ0W((3ceJE,Zu3DHO]WoLmU)I/J*NjU4,K54<Q&(C25no&$aW3u[_8bER'LC,"I:liG8mI/iF+;h[\KN>0H7o4iVma]ML;5*fX\)["kjrqE*<q3\A]u+jWc+u4V8D=iu!Zi3&GEoX=XLeo?3PF61jG',+\GLN6a-p?d7#l%<g()5D!D$QMT@aqA.E0p'cXD>P?;%X@6Gs4=R">qN=cu.WcRcP=PMAm09lg26^gbshE=<>@Y<V/C,5]1CY@<T"pm&#rC;cJg\0_p_BJom*k@kLjB!q7X()spPB=<bPGZ54::%F&Nl^1hNXFAhcQ!Tl3c#Js`2=U6"LK3UFQ:r]o*TQ\7e*\:G!)>Iu$JoDKf:uSbO[,,B"%>a(\J(ECL).DE53'HJnd;a+BlhLS-5ct><#;Wm](^j=K-R,)_W;eC_0c>oQ6^`ZR%4=F@ob5=8LTN3q\61=Dm;(ARuf.*0=J\fU!s5g'GQJD3t#dI02*XC*673m,@T1Wn6D!6r&+_nn:VIAW2ktSkP&`Ek^'\I]t(PRW^bJ8[U3e'0:CHBUO-]'P1t523ungQLk/W5Q2^Cp\[e;+?gOn?,ek6hO2gX8O=W:)<'LR(XN@B@EJY`oe*MC0rF,4hBY"F#l:Yj`I\@&0&`!TJlo"!u""Y/@'ZJ<?'A.U5__hl<*!.>JJ@OQsr,D'hZ0oku.l/:_F!RoFZG/6a`>=A_XD,O:--Bh<=qL$VSB'k=A=7-bp_nUNA0<21;5,f!/t'rWg4/oNhOZg<p\_f`q@L046cM6jRG,@R&)>Mdn::ZLb\P4l"/%NDi<Am,@XTuV;l+2AnU3cB5U-9q8HEJ)=hI`'g'I%lYp#l5$IBtP(+JrYP_h-/CUV\19#no6RIqHUiD:EMWtBPfKsa5Y,R5T0L22#5Tp!kNO23k<,gn_PD_Eb2_&X]NQOpj^laiY1qtZ4mH[e&cC\K/55^!XNc8uZ[kJ4caF\K[iBK8/-TYYIG%-5c,!lI-h/BrZN8-N''(HI"o'%]1OH".Rn2!s$l>l*.uRbYX;M"sqH\[@b\/I`OD<Y_:Fnh'+Y*6>*^122o3qp=P7Mt^J+i-&nU@B\KK:(@/gC,iU/FE[3:D9Z?jmF!fg@hg%[kF`UP^f?I6j1h.:%Y#6L%e4W;Nj/HR`T*)err]Z4]:K~>endstream
 endobj
 xref
 0 12
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000446 00000 n 
-0000000640 00000 n 
-0000000834 00000 n 
-0000000902 00000 n 
-0000001199 00000 n 
-0000001264 00000 n 
-0000004236 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000148 00000 n 
+0000000337 00000 n 
+0000008759 00000 n 
+0000008810 00000 n 
+0000008917 00000 n 
+0000009029 00000 n 
+0000009144 00000 n 
+0000009334 00000 n 
+0000019939 00000 n 
 trailer
 <<
-/ID 
-[<b5c85b0d6b1873c5bcfdf18ac7dabdd6><b5c85b0d6b1873c5bcfdf18ac7dabdd6>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
 /Size 12
+/Root 1 0 R
+/Info 11 0 R
+/ID [ <b5c85b0d6b1873c5bcfdf18ac7dabdd6> <b5c85b0d6b1873c5bcfdf18ac7dabdd6> ]
 >>
 startxref
-7358
+20282
 %%EOF

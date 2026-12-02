@@ -1,8 +1,8 @@
 {
-  "version": "2026-10-23-lifecycle-experimentation",
+  "version": "2026-12-01-mcp-integrations",
   "positioning": "Data Scientist | Revenue Operations Intelligence",
-  "summary": "I build revenue operations intelligence systems that connect Salesforce tooling, lifecycle experimentation, custom MCP reporting, lead scoring, intelligent routing, rep performance monitoring, marketing analytics, automation, University research systems, behavioral research, and predictive models.",
-  "chat_intro": "Ask my resume about lifecycle experiments, custom MCP reporting, Salesforce systems, lead routing, marketing analytics, and research. I may ask a quick follow-up to point you to the strongest evidence.",
+  "summary": "I build revenue operations systems across AI and business data integrations, Salesforce tooling, lifecycle experimentation, lead scoring, routing, performance monitoring, marketing analytics, automation, and research.",
+  "chat_intro": "Ask my resume about MCP integrations, lifecycle experiments, Salesforce systems, lead routing, marketing analytics, and research. I may ask a quick follow-up to point you to the strongest evidence.",
   "initial_message": "Hi, ask me about my lifecycle experiments, Salesforce systems, lead routing, marketing analytics, research, or resume. What would you like to explore?",
   "chat_config": {
     "subtitle": "Interactive resume chat",
@@ -40,12 +40,14 @@
       "Performance monitoring",
       "Probation and coaching systems",
       "Customer lifecycle automation",
+      "Model Context Protocol (MCP) integrations",
       "Attribution modeling",
       "KPI systems"
     ],
     "highlights": [
       "Owns product and marketing analytics across customer behavior, web engagement, and internal operations.",
       "Builds revenue operations systems spanning Salesforce administration, internal services, dashboards, integrations, routing logic, manager consoles, and performance monitoring.",
+      "Set up Model Context Protocol (MCP) integrations for Snowflake, Sigma, and Salesforce, bringing source-specific context, metric definitions, and layered data access into AI sessions for brainstorming, analysis, and performance monitoring.",
       "Built a functioning lead probability and scoring model that predicts a lead's odds of closing within 2% and informs intelligent routing.",
       "Built a Salesforce Workcenter and rep enablement system that doubled overall rep efficiency and cut missed customer communication in half.",
       "Increased daily sale opportunity capacity by 40% and revenue by 20% through smarter routing, standardized calendars, overbooking strategy, and behavior-informed handoffs.",
@@ -105,6 +107,20 @@
     }
   ],
   "projects": [
+    {
+      "name": "MCP Integrations for AI & Business Data",
+      "themes": ["Model Context Protocol", "Snowflake", "Sigma", "Salesforce", "Source-specific business context", "Metric definitions", "Layered access"],
+      "outcomes": [
+        "Enabled teams to use real organizational data in AI work sessions for brainstorming, analysis, and performance monitoring",
+        "Made source-specific guidance and metric definitions available in AI sessions without having to restate them in every prompt"
+      ],
+      "details": [
+        "Set up Model Context Protocol connections across Snowflake, Sigma, and Salesforce.",
+        "Configured each connection with its own organizational context and metric definitions.",
+        "Set up layered access so people can work with the organizational data available to them.",
+        "The public diagram is illustrative. Specific permission tiers, enforcement mechanisms, client details, and quantified results have not been supplied. The public resume assistant cannot access these internal systems."
+      ]
+    },
     {
       "name": "Lifecycle Experimentation + Daily Intelligence",
       "themes": ["A/B testing", "Lifecycle optimization", "Salesforce custom objects", "Variant splitting", "Organization-specific KPIs", "Custom MCP", "Daily trend reports", "AI-written findings", "Significance notifications"],
@@ -244,6 +260,12 @@
     }
   ],
   "skills": {
+    "ai_and_data_integrations": [
+      "Model Context Protocol (MCP) integrations across Snowflake, Sigma, and Salesforce",
+      "Source-specific AI context configuration",
+      "Metric definitions",
+      "Layered data access"
+    ],
     "data_and_statistics": [
       "Predictive modeling",
       "Lead probability modeling",
@@ -327,6 +349,7 @@
   },
   "response_guidance": {
     "preferred_framing": [
+      "MCP Integrations for AI & Business Data: source-specific context, consistent metric definitions, and layered access across Snowflake, Sigma, and Salesforce",
       "Lifecycle Experimentation + Daily Intelligence: Salesforce test setup, variant handling, custom MCP metrics, AI-written daily findings, and significance notifications",
       "Salesforce Workcenter + Rep Enablement System",
       "Manager Console + Performance Operations System",
@@ -345,7 +368,8 @@
       "Do not ask multiple follow-up questions at once.",
       "Do not describe interim lifecycle experiment differences as a proven purchase or revenue lift.",
       "The 14% marketing event improvement is a model-based signal; do not present projected rollout revenue as realized revenue.",
-      "Do not translate the lead model's within-2% claim into 98% classification accuracy; its exact validation metric has not been provided."
+      "Do not translate the lead model's within-2% claim into 98% classification accuracy; its exact validation metric has not been provided.",
+      "Describe the MCP integrations as Braden's internal project; never imply the public resume assistant can query those systems or invent the specific access controls or measured outcomes."
     ]
   },
   "answer_quality_tuning": {
@@ -398,6 +422,7 @@
     ]
   },
   "suggested_prompts": [
+    "How did you set up MCP integrations across Snowflake, Sigma, and Salesforce?",
     "How did you build your lifecycle A/B testing system and custom MCP reporting?",
     "What did you build in your Salesforce Workcenter?",
     "How does your lead scoring model improve routing?",
@@ -441,6 +466,11 @@
     }
   ],
   "follow_up_prompts": {
+    "mcp_integrations": [
+      "What business context and metric definitions did you give each MCP connection?",
+      "How did you set up layered access in your MCP integrations?",
+      "How do teams use your MCP setup for analysis and performance monitoring?"
+    ],
     "lifecycle_experimentation": [
       "How did you set up experiments and variant splitting in Salesforce?",
       "What did your custom MCP contribute to the daily reports?",

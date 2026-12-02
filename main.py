@@ -695,9 +695,13 @@ def pick_followups(user_message: str, answer: str) -> list[str]:
     if not isinstance(prompt_groups, dict):
         return []
 
-    combined = f"{user_message} {answer}".lower()
+    question = user_message.lower()
+    combined = f"{question} {answer.lower()}"
+    experiment_terms = ("a/b", "ab testing", "experiment", "experiments", "experimentation", "lifecycle", "variant", "variants")
     group_name = "general"
-    if matched_terms(combined, ("a/b", "ab testing", "experiment", "experiments", "experimentation", "lifecycle", "variant", "variants")):
+    if matched_terms(question, ("mcp", "model context protocol")) and not matched_terms(question, (*experiment_terms, "daily reports", "daily reporting")):
+        group_name = "mcp_integrations"
+    elif matched_terms(combined, experiment_terms):
         group_name = "lifecycle_experimentation"
     elif matched_terms(combined, ("marketing", "campaign", "source", "medium", "utm", "event", "lead quality", "cpa", "ad spend")):
         group_name = "marketing_analytics"
