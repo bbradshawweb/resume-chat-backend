@@ -211,6 +211,20 @@ class ChatErrorTests(unittest.TestCase):
         prompts = backend.pick_followups("Tell me about your Salesforce A/B testing reports.", "I built a custom MCP.")
         self.assertEqual(prompts, backend.profile_context["follow_up_prompts"]["lifecycle_experimentation"])
 
+    def test_mcp_setup_followups_prioritize_the_question_over_example_projects(self):
+        prompts = backend.pick_followups(
+            "How did you set up MCP across Snowflake, Sigma, and Salesforce?",
+            "One example was lifecycle experimentation.",
+        )
+        self.assertEqual(prompts, backend.profile_context["follow_up_prompts"]["mcp_integrations"])
+
+    def test_lifecycle_mcp_followups_stay_with_the_reporting_project(self):
+        prompts = backend.pick_followups(
+            "What did your custom MCP contribute to the daily reports?",
+            "It pulled predefined metrics for lifecycle experiments.",
+        )
+        self.assertEqual(prompts, backend.profile_context["follow_up_prompts"]["lifecycle_experimentation"])
+
     def test_reports_do_not_accidentally_match_the_rep_keyword(self):
         prompts = backend.pick_followups("What reports did you create?", "I use statistical modeling.")
         self.assertEqual(prompts, backend.profile_context["follow_up_prompts"]["data_science"][:3])
